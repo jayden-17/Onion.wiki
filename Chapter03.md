@@ -18,7 +18,7 @@
 * 언어 : [Kotlin](https://kotlinlang.org) 1.3.21
 * 개발환경 : [IntelliJ IDEA](https://www.jetbrains.com/ko-kr/idea/)
 * 빌드도구 : [Gradle](https://kotlinlang.org/docs/reference/using-gradle.html)
-* Code Repository : [:octocat: GitHub](https://github.com/jinuk17/Onion)
+* 소스저장소 : [:octocat: GitHub](https://github.com/jinuk17/Onion)
 
 ## 3.3 원격 서버에 배포
 
