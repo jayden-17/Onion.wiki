@@ -13,14 +13,14 @@
 8. **질문 상세 보기 화면**에서는 **질문/답변 수정, 삭제**가 가능하다.
 
 
-## 3.2 로컬 개발 환경 구축 [#2](https://github.com/jinuk17/Onion/issues/2)
+## 3.2 로컬 개발 환경 구축 [Issue #2](https://github.com/jinuk17/Onion/issues/2)
 
 * 언어 : [Kotlin](https://kotlinlang.org) 1.3.21
 * 개발환경 : [IntelliJ IDEA](https://www.jetbrains.com/ko-kr/idea/)
 * 빌드도구 : [Gradle](https://kotlinlang.org/docs/reference/using-gradle.html)
 * 소스저장소 : [:octocat: GitHub](https://github.com/jinuk17/Onion)
 
-## 3.3 원격 서버에 배포
+## 3.3 원격 서버에 배포 [Issue #3](https://github.com/jinuk17/Onion/issues/3)
 
 `TODO 원격 서버 아직 준비 못함`
 
@@ -32,4 +32,4 @@
 4. 방화벽 설정
 5. CI, CD 
 
-## 3.4 웹 서버 실습
+## 3.4 웹 서버 실습 [Issue #4](https://github.com/jinuk17/Onion/issues/4)
