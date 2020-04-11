@@ -18,6 +18,7 @@
 ### 7.1.2 회원 목록 실습
 ### 7.1.3 개인정보 수정 실습
 :octocat: [#12](https://github.com/jinuk17/Onion/issues/12)
+
 ---
 ## 7.2 DAO 리팩토링 실습
 #### `ServletContextListener`
