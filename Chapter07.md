@@ -23,4 +23,22 @@
 #### `ServletContextListener`
 `컴파일타임 Exception` vs `런타임 Exception`
 (https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html)
+### 7.2.1 요구사항
+### 7.2.2 요구사항 분리 및 힌트
+---
+## 7.3 동영상을 활용한 DAO 리팩토링 실습
+---
+## 7.4 DAO 리팩토링 및 설명
+### 7.4.1 메소드 분리
+### 7.4.2 클래스 분리
+### 7.4.3 UserDao와 InsertJdbcTemplate의 의존관계 분리
+### 7.4.4 InsertJdbcTemplate과 UpdateJdbcTemplate 통합
+### 7.4.5 User 의존관계 제거 및 SQL 쿼리 인자로 전달
+### 7.4.6 SELECT문에 대한 리팩토링
+### 7.4.7 JdbcTemplate과 SelectJdbcTemplate 통합하기
+### 7.4.8 인터페이스 추가를 통한 문제점 해결
+### 7.4.9 런타임 Exception 추가 및 AutoClosable 활용한 자원 반환
+### 7.4.10 제너릭(generic)을 활용한 개선
+### 7.4.11 가변인자를 활용해 쿼리에 인자 전달하기
+### 7.4.12 람다를 활용한 구현
 :octocat: [#13](https://github.com/jinuk17/Onion/issues/13)
