@@ -19,3 +19,6 @@
 ### 7.1.3 개인정보 수정 실습
 ---
 ## 7.2 DAO 리팩토링 실습
+#### `ServletContextListener`
+`컴파일타임 Exception` vs `런타임 Exception`
+(https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html)
