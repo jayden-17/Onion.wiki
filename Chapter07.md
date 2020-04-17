@@ -23,8 +23,18 @@
 
 ---
 ## 7.2 DAO 리팩토링 실습
-`컴파일타임 Exception` vs `런타임 Exception`
+#### 리팩토링 팁
+  * 변화가 발생하는 부분(개발자가 구현할 수 밖에 없는 부분), 변화가 없는 부분(공통 라이브러리로 분리할 부분) 분리
+
+#### `컴파일타임 Exception` vs `런타임 Exception`
 (https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html)
+  * API 를 사용하는 모든 곳에서 이 예외를 처리해야하는가? Yes -> `컴파일타임 Exception`
+  * API 를 사용하는 일부분에서 이 예외를 처리해야하는가? Yes -> `런타임 Exception`
+  * 큰 문제가 발생했는가? 복구할 방법이 없는가? Yes -> `런타임 Exception`
+  * 아직도 애매한가? Yes -> `런타임 Exception`
+
+> 대부분 RuntimeException 사용
+
 ### 7.2.1 요구사항
 ### 7.2.2 요구사항 분리 및 힌트
 ---
