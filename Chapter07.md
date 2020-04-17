@@ -14,7 +14,9 @@
 `http://github.com/slipp/jwp-basic` / `step2-user-with-mvc-framework` 
 ### 7.1.1 실습 코드 리뷰 및 JDBC 복습
 #### `ServletContextListener`
-:bangbang:
+  * `@WebListener` 설정 또는 `addListener()` 을 통해 등록 가능
+  * `contextInitialized`, `contextDestroyed` 시점의 코드를 추가할 수 있다.
+
 ### 7.1.2 회원 목록 실습
 ### 7.1.3 개인정보 수정 실습
 :octocat: [#12](https://github.com/jinuk17/Onion/issues/12)
