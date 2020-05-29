@@ -8,7 +8,10 @@
 
 
 ## 12.2 필드와 setter 메소드 `@Inject` 구현
+:octocat: [#17](#https://github.com/jinuk17/Onion/issues/17)
+
 ## 12.3 `@Inject` 개선 
+
 ## 12.4 설정 추가를 통한 유연성 확보
 ## 12.5 외부 라이브러리 클래스를 빈으로 등록하기 
 ## 12.6 초기화 기능 추가
